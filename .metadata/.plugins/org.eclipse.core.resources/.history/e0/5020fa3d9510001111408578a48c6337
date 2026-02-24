@@ -1,0 +1,4 @@
+spring.application.name=MailGenius
+spring.ai.openai.api-key=AIzaSyB4IwYILbJLCML20U25BdJjDeWUMDxspzQ
+spring.ai.openai.base-url=https://generativelanguage.googleapis.com/v1beta/openai
+spring.ai.openai.chat.options.model=gemini-2.5-flash

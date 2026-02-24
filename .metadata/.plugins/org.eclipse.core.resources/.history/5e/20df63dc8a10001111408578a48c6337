@@ -1,0 +1,14 @@
+package com.email.writer.service;
+
+import org.springframework.stereotype.Service;
+
+import com.email.writer.DTO.EmailRequestDTO;
+
+@Service
+public class EmailGeneratorService {
+
+	public String generateEmailReply(EmailRequestDTO request) {
+		
+	}
+
+}
